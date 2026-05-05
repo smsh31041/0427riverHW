@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="0427riverHW/0427riverHW.csproj" />
+  <Project Path="S1 reverse/S1 reverse.csproj" Id="fa4912eb-b3e5-42c5-b526-cf25905d43e8" />
+  <Project Path="S2/S2.csproj" Id="76110b3f-c975-4bdb-887e-d564c4165f13" />
+  <Project Path="S3/S3.csproj" Id="825a4dc0-7c75-4c3a-9cbf-816dd613b926" />
+</Solution>
